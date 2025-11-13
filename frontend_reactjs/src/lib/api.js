@@ -1,5 +1,5 @@
 // API base URL - Gateway service
-const API_BASE_URL = 'http://16.170.40.72:8080/api';
+const API_BASE_URL = 'http://13.50.233.134:8080/api';
 
 // Get auth token from localStorage
 function getAuthToken() {
